@@ -3265,3 +3265,29 @@ body[data-pagina="contatti"] .vfa-business-area {
     transition:none !important;
   }
 }
+
+
+/* VFA 2026-12-02 | Titoli hero e header Contatti */
+/*
+ * La doppia T nel titolo VITTORIO mostrava una fessura blu tra le aste
+ * superiori: minimo overlap e contorno dello stesso bianco per eliminarla
+ * senza introdurre nuovi livelli o elementi grafici.
+ */
+.s-forma .parola {
+  letter-spacing:-.052em !important;
+  -webkit-text-stroke:1px #fff;
+}
+
+/* Il titolo di apertura Esperienze deve essere interamente maiuscolo. */
+.s-lun .fantasma {
+  text-transform:uppercase !important;
+}
+
+/*
+ * Nei Contatti, elimina i link/titoli del menu superiore che si
+ * sovrappongono all'hero; mantieni logo, menu e dock di navigazione.
+ * Il top header su telefono rimane nascosto dalla regola esistente.
+ */
+body[data-pagina="contatti"] .nav .testa-top .link-top {
+  display:none !important;
+}
